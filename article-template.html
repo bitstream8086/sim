@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TITLE PATTERN: "<Article title> – The Empty World" -->
+<title>Article title – The Empty World</title>
+<link rel="stylesheet" href="styles/wiki.css">
+</head>
+
+<!--
+  ============================================================================
+  ARTICLE TEMPLATE
+  ----------------------------------------------------------------------------
+  Copy this file, rename it, and fill in the slots marked  <<< ... >>>  or
+  "PLACEHOLDER". Nothing else in the file needs to change.
+
+  File naming convention:  articles/YYYY-MM-DD-slug.html
+    e.g.  articles/2027-01-02-day-2.html
+          articles/2027-01-05-runner-up.html
+
+  Required on <body>:
+    data-page          "article"  (drives the header tabs)
+    data-base          ".."       (path back to the site root; "." at root)
+    data-article-title "Full article title"  (used in the footer)
+    data-article-kind  "Encyclopedia article" | "Supplement" | "Infobox"
+
+  Structure, in order (all h2 sections after the lead get an id; the table of
+  contents is generated automatically once there are three or more of them):
+    1. h1 title + .article-subtitle line
+    2. optional .hatnote
+    3. <table class="infobox">   (early, so it floats beside the lead)
+    4. .lead paragraph(s)
+    5. <div id="toc-slot"></div>  (filled automatically)
+    6. h2 Overview
+    7. h2 Chronology            (list.chronology)
+    8. h2 Regional developments
+    9. h2 Technological and infrastructural developments
+   10. h2 Consequences
+   11. h2 See also              (ul of .redlink items or real links)
+   12. h2 Sources and historical uncertainty
+   13. .category-bar
+   14. h2 Interactive choices   (ol.choices with four li.choice)
+  ============================================================================
+-->
+
+<body data-page="article" data-base="." data-article-title="PLACEHOLDER TITLE" data-article-kind="Encyclopedia article">
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="content" id="content">
+
+    <article class="wiki-article">
+
+      <!-- 1. TITLE ------------------------------------------------------- -->
+      <h1>PLACEHOLDER TITLE</h1>
+      <p class="article-subtitle">PLACEHOLDER — coverage period or descriptive line</p>
+
+      <!-- 2. HATNOTE (optional) ------------------------------------------ -->
+      <div class="hatnote">This article covers PLACEHOLDER. For PLACEHOLDER, see PLACEHOLDER.</div>
+
+      <!-- 3. INFOBOX ------------------------------------------------------ -->
+      <table class="infobox">
+        <caption>PLACEHOLDER TITLE</caption>
+        <tbody>
+          <tr><th scope="row">Period</th><td>PLACEHOLDER</td></tr>
+          <tr><th scope="row">Human population</th><td>0 (from 22:59:00 UTC, 31 Dec 2026)</td></tr>
+          <tr><th scope="row">Major active entities</th><td>PLACEHOLDER</td></tr>
+          <tr><th scope="row">Infrastructure</th><td>PLACEHOLDER</td></tr>
+          <tr><th scope="row">Major developments</th><td>PLACEHOLDER</td></tr>
+          <tr><th scope="row">Geographical focus</th><td>PLACEHOLDER</td></tr>
+          <tr><th scope="row">Overall condition</th><td>PLACEHOLDER</td></tr>
+        </tbody>
+      </table>
+
+      <!-- 4. LEAD -------------------------------------------------------- -->
+      <p class="lead">
+        PLACEHOLDER — two to four sentences stating what happened in this period and why it
+        matters. Written in the past tense, analytically, with no witness language.
+      </p>
+      <p>
+        PLACEHOLDER — a second lead paragraph, if the period needs one.
+      </p>
+
+      <!-- 5. TABLE OF CONTENTS (generated) -------------------------------- -->
+      <div id="toc-slot"></div>
+
+      <!-- 6. OVERVIEW ----------------------------------------------------- -->
+      <h2 id="overview">Overview</h2>
+      <p>PLACEHOLDER — the period's central developments in two to four substantial paragraphs.</p>
+
+      <!-- 7. CHRONOLOGY --------------------------------------------------- -->
+      <h2 id="chronology">Chronology</h2>
+      <p class="hatnote">All times UTC unless stated.</p>
+      <ol class="chronology">
+        <li><time>00:00</time> PLACEHOLDER — event, with the record it comes from if known.</li>
+        <li><time>00:00</time> PLACEHOLDER.</li>
+        <li><time>00:00</time> PLACEHOLDER.</li>
+      </ol>
+
+      <!-- 8. REGIONAL DEVELOPMENT ------------------------------------------ -->
+      <h2 id="regional">Regional developments</h2>
+      <h3 id="regional-a">PLACEHOLDER region</h3>
+      <p>PLACEHOLDER.</p>
+      <h3 id="regional-b">PLACEHOLDER region</h3>
+      <p>PLACEHOLDER.</p>
+
+      <!-- 9. TECHNOLOGY ---------------------------------------------------- -->
+      <h2 id="technology">Technological and infrastructural developments</h2>
+      <p>PLACEHOLDER — electricity, networks, water, transport, industrial plant, AI systems.</p>
+
+      <!-- 10. CONSEQUENCES -------------------------------------------------- -->
+      <h2 id="consequences">Consequences</h2>
+      <p>PLACEHOLDER — immediate implications and what they set running.</p>
+
+      <!-- 11. SEE ALSO ------------------------------------------------------ -->
+      <h2 id="see-also">See also</h2>
+      <ul>
+        <li><a href="#" class="redlink" title="Article not yet compiled">PLACEHOLDER article</a></li>
+        <li><a href="#" class="redlink" title="Article not yet compiled">PLACEHOLDER article</a></li>
+        <li><a href="#" class="redlink" title="Article not yet compiled">PLACEHOLDER article</a></li>
+      </ul>
+
+      <!-- 12. SOURCES -------------------------------------------------------- -->
+      <h2 id="sources">Sources and historical uncertainty</h2>
+      <dl>
+        <dt>Directly recorded</dt>
+        <dd>PLACEHOLDER</dd>
+        <dt>Reconstructed</dt>
+        <dd>PLACEHOLDER</dd>
+        <dt>Inferred</dt>
+        <dd>PLACEHOLDER</dd>
+        <dt>Unknown or disputed</dt>
+        <dd>PLACEHOLDER</dd>
+      </dl>
+
+      <!-- 13. CATEGORIES ------------------------------------------------------ -->
+      <div class="category-bar">
+        <span class="category-bar__label">Categories:</span>
+        <a href="#" class="redlink">PLACEHOLDER</a>
+        <a href="#" class="redlink">PLACEHOLDER</a>
+      </div>
+
+      <!-- 14. INTERACTIVE CHOICES --------------------------------------------- -->
+      <h2 id="choices">Interactive choices</h2>
+      <p class="hatnote">
+        The simulation is open-ended. The four options below are divergent courses the record
+        could take; each is a distinct causal direction, not a variation on the others.
+      </p>
+      <ol class="choices">
+        <li class="choice">
+          <span class="choice__label">Option A</span>
+          <h3>PLACEHOLDER</h3>
+          <p>PLACEHOLDER</p>
+        </li>
+        <li class="choice">
+          <span class="choice__label">Option B</span>
+          <h3>PLACEHOLDER</h3>
+          <p>PLACEHOLDER</p>
+        </li>
+        <li class="choice">
+          <span class="choice__label">Option C</span>
+          <h3>PLACEHOLDER</h3>
+          <p>PLACEHOLDER</p>
+        </li>
+        <li class="choice">
+          <span class="choice__label">Option D</span>
+          <h3>Custom input</h3>
+          <p>Describe an action, decision, event or direction of your own.</p>
+        </li>
+      </ol>
+
+    </article>
+
+  </main>
+</div>
+
+<script src="scripts/wiki.js"></script>
+</body>
+</html>
